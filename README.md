@@ -6,6 +6,16 @@ Site: https://trilhadefalaapp.com.br
 
 *O código-fonte do produto é privado. Este repositório documenta a arquitetura e as funcionalidades.*
 
+## Telas
+
+![Trilha de Fala: tela de decks e meta diária](trilha-decks.png)
+
+### Outro projeto: sistema de delivery (código privado)
+
+![Cardápio online do delivery](delivery-loja.png)
+
+![Painel de gestão de pedidos do delivery](delivery-painel.png)
+
 ## Para quem é
 
 Quem já tem base de inglês (nível intermediário ou avançado) e quer praticar fala, escuta, escrita e leitura com conteúdo real, como vídeos, músicas e textos.
