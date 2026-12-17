@@ -35,7 +35,7 @@ Fluxo de criação de deck: upload do arquivo, checagem do limite da conta, tran
 
 ## Qualidade
 
-- Testes automatizados da lógica de repetição espaçada (17 testes com node --test)
+- 133 testes automatizados em 17 arquivos (node --test), incluindo a lógica de repetição espaçada
 - Autenticação com JWT e senha com hash
 - CORS restrito, limite de tentativas no login e política de privacidade e termos de uso (LGPD)
 - Rotas internas protegidas por chave de API
